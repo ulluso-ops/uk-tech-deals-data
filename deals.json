@@ -1,0 +1,226 @@
+{
+  "source": "sample",
+  "updatedAt": "2026-11-28T13:38:17.150Z",
+  "deals": [
+    {
+      "id": "1",
+      "name": "Apple iPhone 16 128GB",
+      "category": "Phones",
+      "price": 649,
+      "oldPrice": 699,
+      "retailer": "Currys",
+      "imageUrl": "https://placehold.co/400x400/png?text=Apple%20iPhone%2016%20128GB",
+      "url": "https://www.currys.co.uk/search?q=Apple%20iPhone%2016%20128GB"
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S25 256GB",
+      "category": "Phones",
+      "price": 699,
+      "oldPrice": 859,
+      "retailer": "Amazon",
+      "imageUrl": "https://placehold.co/400x400/png?text=Samsung%20Galaxy%20S25%20256GB",
+      "url": "https://www.amazon.co.uk/s?k=Samsung%20Galaxy%20S25%20256GB"
+    },
+    {
+      "id": "3",
+      "name": "Google Pixel 9a 128GB",
+      "category": "Phones",
+      "price": 349,
+      "oldPrice": 399,
+      "retailer": "Argos",
+      "imageUrl": "https://placehold.co/400x400/png?text=Google%20Pixel%209a%20128GB",
+      "url": "https://www.argos.co.uk/search/Google%20Pixel%209a%20128GB/"
+    },
+    {
+      "id": "4",
+      "name": "Apple MacBook Air 13\" M4",
+      "category": "Laptops",
+      "price": 899,
+      "oldPrice": 999,
+      "retailer": "John Lewis",
+      "imageUrl": "https://placehold.co/400x400/png?text=Apple%20MacBook%20Air%2013%22%20M4",
+      "url": "https://www.johnlewis.com/search?search-term=Apple%20MacBook%20Air%2013%22%20M4"
+    },
+    {
+      "id": "5",
+      "name": "Lenovo IdeaPad Slim 5 14\"",
+      "category": "Laptops",
+      "price": 549,
+      "oldPrice": 699,
+      "retailer": "Currys",
+      "imageUrl": "https://placehold.co/400x400/png?text=Lenovo%20IdeaPad%20Slim%205%2014%22",
+      "url": "https://www.currys.co.uk/search?q=Lenovo%20IdeaPad%20Slim%205%2014%22"
+    },
+    {
+      "id": "6",
+      "name": "HP Chromebook 14\"",
+      "category": "Laptops",
+      "price": 179,
+      "oldPrice": 249,
+      "retailer": "Argos",
+      "imageUrl": "https://placehold.co/400x400/png?text=HP%20Chromebook%2014%22",
+      "url": "https://www.argos.co.uk/search/HP%20Chromebook%2014%22/"
+    },
+    {
+      "id": "7",
+      "name": "Apple iPad 11\" 128GB",
+      "category": "Tablets",
+      "price": 299,
+      "oldPrice": 329,
+      "retailer": "Amazon",
+      "imageUrl": "https://placehold.co/400x400/png?text=Apple%20iPad%2011%22%20128GB",
+      "url": "https://www.amazon.co.uk/s?k=Apple%20iPad%2011%22%20128GB"
+    },
+    {
+      "id": "8",
+      "name": "Samsung Galaxy Tab S10 FE",
+      "category": "Tablets",
+      "price": 379,
+      "oldPrice": 499,
+      "retailer": "Currys",
+      "imageUrl": "https://placehold.co/400x400/png?text=Samsung%20Galaxy%20Tab%20S10%20FE",
+      "url": "https://www.currys.co.uk/search?q=Samsung%20Galaxy%20Tab%20S10%20FE"
+    },
+    {
+      "id": "9",
+      "name": "Amazon Fire HD 10",
+      "category": "Tablets",
+      "price": 89,
+      "oldPrice": 149,
+      "retailer": "Amazon",
+      "imageUrl": "https://placehold.co/400x400/png?text=Amazon%20Fire%20HD%2010",
+      "url": "https://www.amazon.co.uk/s?k=Amazon%20Fire%20HD%2010"
+    },
+    {
+      "id": "10",
+      "name": "Sony WH-1000XM5 Headphones",
+      "category": "Audio",
+      "price": 249,
+      "oldPrice": 379,
+      "retailer": "John Lewis",
+      "imageUrl": "https://placehold.co/400x400/png?text=Sony%20WH-1000XM5%20Headphones",
+      "url": "https://www.johnlewis.com/search?search-term=Sony%20WH-1000XM5%20Headphones"
+    },
+    {
+      "id": "11",
+      "name": "Apple AirPods Pro 2",
+      "category": "Audio",
+      "price": 179,
+      "oldPrice": 229,
+      "retailer": "Argos",
+      "imageUrl": "https://placehold.co/400x400/png?text=Apple%20AirPods%20Pro%202",
+      "url": "https://www.argos.co.uk/search/Apple%20AirPods%20Pro%202/"
+    },
+    {
+      "id": "12",
+      "name": "Sonos Era 100 Speaker",
+      "category": "Audio",
+      "price": 179,
+      "oldPrice": 219,
+      "retailer": "Currys",
+      "imageUrl": "https://placehold.co/400x400/png?text=Sonos%20Era%20100%20Speaker",
+      "url": "https://www.currys.co.uk/search?q=Sonos%20Era%20100%20Speaker"
+    },
+    {
+      "id": "13",
+      "name": "LG C4 55\" OLED TV",
+      "category": "TVs",
+      "price": 999,
+      "oldPrice": 1399,
+      "retailer": "Currys",
+      "imageUrl": "https://placehold.co/400x400/png?text=LG%20C4%2055%22%20OLED%20TV",
+      "url": "https://www.currys.co.uk/search?q=LG%20C4%2055%22%20OLED%20TV"
+    },
+    {
+      "id": "14",
+      "name": "Samsung 50\" Crystal UHD 4K TV",
+      "category": "TVs",
+      "price": 329,
+      "oldPrice": 429,
+      "retailer": "Argos",
+      "imageUrl": "https://placehold.co/400x400/png?text=Samsung%2050%22%20Crystal%20UHD%204K%20TV",
+      "url": "https://www.argos.co.uk/search/Samsung%2050%22%20Crystal%20UHD%204K%20TV/"
+    },
+    {
+      "id": "15",
+      "name": "Sony PlayStation 5 Slim Digital",
+      "category": "Gaming",
+      "price": 349,
+      "oldPrice": 399,
+      "retailer": "Amazon",
+      "imageUrl": "https://placehold.co/400x400/png?text=Sony%20PlayStation%205%20Slim%20Digital",
+      "url": "https://www.amazon.co.uk/s?k=Sony%20PlayStation%205%20Slim%20Digital"
+    },
+    {
+      "id": "16",
+      "name": "Xbox Wireless Controller",
+      "category": "Gaming",
+      "price": 39,
+      "oldPrice": 54.99,
+      "retailer": "Argos",
+      "imageUrl": "https://placehold.co/400x400/png?text=Xbox%20Wireless%20Controller",
+      "url": "https://www.argos.co.uk/search/Xbox%20Wireless%20Controller/"
+    },
+    {
+      "id": "17",
+      "name": "Amazon Echo Dot (5th Gen)",
+      "category": "Smart home",
+      "price": 29.99,
+      "oldPrice": 54.99,
+      "retailer": "Amazon",
+      "imageUrl": "https://placehold.co/400x400/png?text=Amazon%20Echo%20Dot%20(5th%20Gen)",
+      "url": "https://www.amazon.co.uk/s?k=Amazon%20Echo%20Dot%20(5th%20Gen)"
+    },
+    {
+      "id": "18",
+      "name": "Google Nest Thermostat",
+      "category": "Smart home",
+      "price": 99,
+      "oldPrice": 129,
+      "retailer": "John Lewis",
+      "imageUrl": "https://placehold.co/400x400/png?text=Google%20Nest%20Thermostat",
+      "url": "https://www.johnlewis.com/search?search-term=Google%20Nest%20Thermostat"
+    },
+    {
+      "id": "19",
+      "name": "Ring Video Doorbell",
+      "category": "Smart home",
+      "price": 59.99,
+      "oldPrice": 99.99,
+      "retailer": "Argos",
+      "imageUrl": "https://placehold.co/400x400/png?text=Ring%20Video%20Doorbell",
+      "url": "https://www.argos.co.uk/search/Ring%20Video%20Doorbell/"
+    },
+    {
+      "id": "20",
+      "name": "Anker 20W USB-C Charger",
+      "category": "Accessories",
+      "price": 12.99,
+      "oldPrice": 19.99,
+      "retailer": "Amazon",
+      "imageUrl": "https://placehold.co/400x400/png?text=Anker%2020W%20USB-C%20Charger",
+      "url": "https://www.amazon.co.uk/s?k=Anker%2020W%20USB-C%20Charger"
+    },
+    {
+      "id": "21",
+      "name": "Samsung 1TB T7 Portable SSD",
+      "category": "Accessories",
+      "price": 89,
+      "oldPrice": 129,
+      "retailer": "Currys",
+      "imageUrl": "https://placehold.co/400x400/png?text=Samsung%201TB%20T7%20Portable%20SSD",
+      "url": "https://www.currys.co.uk/search?q=Samsung%201TB%20T7%20Portable%20SSD"
+    },
+    {
+      "id": "22",
+      "name": "Logitech MX Master 3S Mouse",
+      "category": "Accessories",
+      "price": 69,
+      "oldPrice": 99.99,
+      "retailer": "John Lewis",
+      "imageUrl": "https://placehold.co/400x400/png?text=Logitech%20MX%20Master%203S%20Mouse",
+      "url": "https://www.johnlewis.com/search?search-term=Logitech%20MX%20Master%203S%20Mouse"
+    }
+  ]
+}
